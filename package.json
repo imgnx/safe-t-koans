@@ -1,0 +1,28 @@
+{
+  "name": "safe-t-koans",
+  "type": "commonjs",
+  "version": "2025.1.18",
+  "description": "It should describe itself as a type-safe way to truly test JavaScript using Koans.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your_username/repo_name.git"
+  },
+  "scripts": {
+    "test": "it should not work."
+  },
+  "author": "Donald W. Moore Jr.",
+  "license": "ISC",
+  "scripts": {
+    "koans": "jest --bail=1 --runInBand"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.6",
+    "@babel/preset-react": "^7.28.5",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "@testing-library/user-event": "^14.6.1",
+    "babel-jest": "^30.2.0",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0"
+  }
+}
